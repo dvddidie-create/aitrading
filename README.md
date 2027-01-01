@@ -1,0 +1,2 @@
+# quantForge
+Trading Ideas

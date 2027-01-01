@@ -1,0 +1,9 @@
+.git/
+target/
+.vscode/
+.idea/
+node_modules/
+.env
+.env.*
+*.log
+fly.toml
