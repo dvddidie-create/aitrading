@@ -33,4 +33,4 @@ COPY --from=builder \
     /usr/local/bin/quantforge-agent
 
 # Start Quantforge
-CMD ["/usr/local/bin/quantforge-agent"]
+CMD ["/usr/local/bin/quantforge-agent", "--serve"]
